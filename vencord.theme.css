@@ -1,0 +1,29 @@
+/**
+* @name base16 Discord
+* @author @bypass_
+* @version 0.1.0
+* @description Built using the Underwater Omarchy palette
+* @source https://github.com/imbypass/base16-Discord
+**/
+
+/* import the parent */
+@import url('https://imbypass.github.io/base16-discord/omarchy-discord.theme.css');
+
+:root {
+    --color00: #001c1f;
+    --color01: #d3464d;
+    --color02: #63b784;
+    --color03: #f3b863;
+    --color04: #568ccf;
+    --color05: #8b66d6;
+    --color06: #4fb7ae;
+    --color07: #d4e1e8;
+    --color08: #004852;
+    --color09: #ff6670;
+    --color10: #72e1a6;
+    --color11: #ffe08a;
+    --color12: #5caeff;
+    --color13: #b788ff;
+    --color14: #4de3e3;
+    --color15: #f2f7f9;
+}

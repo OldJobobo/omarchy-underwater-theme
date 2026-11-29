@@ -1,0 +1,66 @@
+# Underwater — Deep Oceanic Next for Omarchy (OldJobobo)
+# Adapted from Deep Oceanic Next (Base24) by spearkkk.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in deep-oceanic-next.yaml.
+mode = "dark"
+
+accent = "#568ccf"
+active_border_color = "#5caeff"
+cursor = "#e0e9ef"
+
+selection = "#003640"
+selection_foreground = "#f2f7f9"
+selection_background = "#003640"
+
+muted = "#004852"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgba(5caeffee) rgba(4de3e3ee) rgba(72e1a6ee) rgba(568ccfee) 45deg"
+hyprland_inactive_border = "rgba(004852aa)"
+
+# Abyssal teal surface ramp
+background = "#001c1f"
+dark_background = "#1f2628"
+darker_background = "#2a2f30"
+lighter_background = "#002931"
+
+# Surface-foam foreground ramp
+foreground = "#d4e1e8"
+dark_foreground = "#0093a3"
+light_foreground = "#e0e9ef"
+bright_foreground = "#f2f7f9"
+
+# Deep Oceanic Next semantic accents (base08-base0F)
+red = "#d3464d"
+orange = "#e37552"
+yellow = "#f3b863"
+green = "#63b784"
+cyan = "#4fb7ae"
+blue = "#568ccf"
+magenta = "#8b66d6"
+brown = "#d0658e"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#ff6670"
+bright_yellow = "#ffe08a"
+bright_green = "#72e1a6"
+bright_cyan = "#4de3e3"
+bright_blue = "#5caeff"
+bright_magenta = "#b788ff"
+
+# Explicit ANSI compatibility mirrors
+color0 = "#001c1f"
+color1 = "#d3464d"
+color2 = "#63b784"
+color3 = "#f3b863"
+color4 = "#568ccf"
+color5 = "#8b66d6"
+color6 = "#4fb7ae"
+color7 = "#d4e1e8"
+color8 = "#004852"
+color9 = "#ff6670"
+color10 = "#72e1a6"
+color11 = "#ffe08a"
+color12 = "#5caeff"
+color13 = "#b788ff"
+color14 = "#4de3e3"
+color15 = "#f2f7f9"
